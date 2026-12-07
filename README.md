@@ -22,6 +22,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/nitin-chahar/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nitin-chahar/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nitin-chahar/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nitin-chahar/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/nitin-chahar/LEETCODE/tree/master/2409-count-days-spent-together) |
@@ -136,6 +137,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nitin-chahar/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nitin-chahar/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Design
 |  |
@@ -183,4 +185,8 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nitin-chahar/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nitin-chahar/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
