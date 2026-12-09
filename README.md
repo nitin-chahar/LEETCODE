@@ -25,6 +25,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nitin-chahar/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nitin-chahar/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nitin-chahar/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/nitin-chahar/LEETCODE/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nitin-chahar/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/nitin-chahar/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -52,6 +53,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/nitin-chahar/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/nitin-chahar/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [2256-minimum-average-difference](https://github.com/nitin-chahar/LEETCODE/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nitin-chahar/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/nitin-chahar/LEETCODE/tree/master/2747-count-zero-request-servers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nitin-chahar/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -109,6 +111,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/nitin-chahar/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/nitin-chahar/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/nitin-chahar/LEETCODE/tree/master/2747-count-zero-request-servers) |
 ## Sliding Window
 |  |
@@ -191,4 +194,8 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nitin-chahar/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
