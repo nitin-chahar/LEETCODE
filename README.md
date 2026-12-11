@@ -30,6 +30,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nitin-chahar/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/nitin-chahar/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nitin-chahar/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nitin-chahar/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nitin-chahar/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
