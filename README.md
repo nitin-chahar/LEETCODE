@@ -40,6 +40,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [2409-count-days-spent-together](https://github.com/nitin-chahar/LEETCODE/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/nitin-chahar/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nitin-chahar/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nitin-chahar/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Array
 |  |
@@ -60,6 +61,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [2747-count-zero-request-servers](https://github.com/nitin-chahar/LEETCODE/tree/master/2747-count-zero-request-servers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nitin-chahar/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nitin-chahar/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nitin-chahar/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3963-create-grid-with-exactly-one-path](https://github.com/nitin-chahar/LEETCODE/tree/master/3963-create-grid-with-exactly-one-path) |
 ## Depth-First Search
@@ -98,6 +100,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nitin-chahar/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nitin-chahar/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/nitin-chahar/LEETCODE/tree/master/2747-count-zero-request-servers) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -148,6 +151,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nitin-chahar/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nitin-chahar/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Design
 |  |
 | ------- |
