@@ -55,6 +55,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nitin-chahar/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/nitin-chahar/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/nitin-chahar/LEETCODE/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/nitin-chahar/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/nitin-chahar/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/nitin-chahar/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/2301-match-substring-after-replacement) |
@@ -71,6 +72,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [1202-smallest-string-with-swaps](https://github.com/nitin-chahar/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/nitin-chahar/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/nitin-chahar/LEETCODE/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/nitin-chahar/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nitin-chahar/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
@@ -78,6 +80,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [1202-smallest-string-with-swaps](https://github.com/nitin-chahar/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/nitin-chahar/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/nitin-chahar/LEETCODE/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/nitin-chahar/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nitin-chahar/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
@@ -91,6 +94,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/nitin-chahar/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/nitin-chahar/LEETCODE/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/nitin-chahar/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nitin-chahar/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3963-create-grid-with-exactly-one-path](https://github.com/nitin-chahar/LEETCODE/tree/master/3963-create-grid-with-exactly-one-path) |
 ## Sorting
