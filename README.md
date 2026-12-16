@@ -65,6 +65,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nitin-chahar/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nitin-chahar/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/nitin-chahar/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3963-create-grid-with-exactly-one-path](https://github.com/nitin-chahar/LEETCODE/tree/master/3963-create-grid-with-exactly-one-path) |
 ## Depth-First Search
 |  |
@@ -208,6 +209,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nitin-chahar/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/nitin-chahar/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## String Matching
 |  |
 | ------- |
