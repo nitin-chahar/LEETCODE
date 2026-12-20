@@ -58,6 +58,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [1882-process-tasks-using-servers](https://github.com/nitin-chahar/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nitin-chahar/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/nitin-chahar/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/nitin-chahar/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/nitin-chahar/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/nitin-chahar/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/2301-match-substring-after-replacement) |
@@ -207,6 +208,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/nitin-chahar/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nitin-chahar/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
@@ -217,4 +219,8 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/2301-match-substring-after-replacement) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/nitin-chahar/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
