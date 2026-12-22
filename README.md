@@ -29,6 +29,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nitin-chahar/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/nitin-chahar/LEETCODE/tree/master/2409-count-days-spent-together) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nitin-chahar/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nitin-chahar/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/nitin-chahar/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nitin-chahar/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
@@ -109,6 +110,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nitin-chahar/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nitin-chahar/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/nitin-chahar/LEETCODE/tree/master/2747-count-zero-request-servers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nitin-chahar/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
@@ -130,6 +132,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | [2295-replace-elements-in-an-array](https://github.com/nitin-chahar/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/nitin-chahar/LEETCODE/tree/master/2747-count-zero-request-servers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nitin-chahar/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -144,6 +147,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/nitin-chahar/LEETCODE/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nitin-chahar/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
@@ -161,6 +165,7 @@ A curated collection of LeetCode solutions showcasing problem-solving skills, al
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nitin-chahar/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/nitin-chahar/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nitin-chahar/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nitin-chahar/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Design
 |  |
